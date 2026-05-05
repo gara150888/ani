@@ -1,0 +1,225 @@
+================== PROJECT STRUCTURE ==================
+
+📦 ROOT FILES
+.env
+.gitignore
+bun.lock
+components.json
+eslint.config.mjs
+g.bat
+next-env.d.ts
+next.config.ts
+package.json
+postcss.config.mjs
+prisma.config.ts
+README.md
+REFACTORING_STATUS.txt
+tsconfig.json
+
+📁 actions
+C:\USERS\GARA\MUSIC\ANI\ACTIONS
+Invalid path - \USERS\GARA\MUSIC\ANI\ACTIONS
+No subfolders exist 
+
+
+📁 app
+C:\USERS\GARA\MUSIC\ANI\APP
+|   favicon.ico
+|   globals.css
+|   layout.tsx
+|   page.tsx
+|   
++---(auth)
+|   +---sign-in
+|   |   \---[[...sign-in]]
+|   |           page.tsx
+|   |           
+|   \---sign-up
+|       \---[[...sign-up]]
+|               page.tsx
+|               
++---(routes)
+|   |   layout.tsx
+|   |   
+|   +---admin
+|   |   |   page.tsx
+|   |   |   
+|   |   +---create-game
+|   |   |       page.tsx
+|   |   |       
+|   |   \---create-match
+|   |           page.tsx
+|   |           
+|   +---challenges
+|   |   \---create
+|   |           page.tsx
+|   |           
+|   +---dashboard
+|   |   |   page.tsx
+|   |   |   
+|   |   \---[id]
+|   |           page.tsx
+|   |           
+|   +---deposit
+|   |       page.tsx
+|   |       
+|   +---games
+|   +---joined
+|   |       page.tsx
+|   |       
+|   +---matches
+|   \---profile
+|       |   page.tsx
+|       |   
+|       +---edit
+|       |       page.tsx
+|       |       
+|       \---[id]
+|               page.tsx
+|               
+\---api
+    +---challenges
+    |   |   route.ts
+    |   |   
+    |   +---available
+    |   |       route.ts
+    |   |       
+    |   +---my
+    |   |       route.ts
+    |   |       
+    |   \---[id]
+    |       |   route.ts
+    |       |   
+    |       +---join
+    |       |       route.ts
+    |       |       
+    |       +---leave
+    |       |       route.ts
+    |       |       
+    |       \---teams
+    |               route.ts
+    |               
+    +---createOrder
+    |       route.ts
+    |       
+    +---games
+    |       route.ts
+    |       
+    +---join
+    |       route.ts
+    |       
+    +---matches
+    |       route.ts
+    |       
+    +---verifyOrder
+    |       route.ts
+    |       
+    \---webhooks
+        \---clerk
+                route.ts
+                
+
+📁 components
+C:\USERS\GARA\MUSIC\ANI\COMPONENTS
++---layout
+|       app-sidebar.tsx
+|       CBlock.tsx
+|       nav-main.tsx
+|       nav-projects-admin-client.tsx
+|       nav-projects-admin.tsx
+|       nav-projects.tsx
+|       nav-user.tsx
+|       team-switcher.tsx
+|       
++---shared
+|       LoadingState.tsx
+|       
+\---ui
+        alert-dialog.tsx
+        aspect-ratio.tsx
+        avatar.tsx
+        badge.tsx
+        breadcrumb.tsx
+        button.tsx
+        card.tsx
+        collapsible.tsx
+        dialog.tsx
+        dropdown-menu.tsx
+        field.tsx
+        hover-card.tsx
+        input.tsx
+        label.tsx
+        progress.tsx
+        scroll-area.tsx
+        select.tsx
+        separator.tsx
+        sheet.tsx
+        sidebar.tsx
+        skeleton.tsx
+        sonner.tsx
+        switch.tsx
+        tabs.tsx
+        textarea.tsx
+        toggle.tsx
+        tooltip.tsx
+        
+
+📁 hooks
+C:\USERS\GARA\MUSIC\ANI\HOOKS
+    use-mobile.ts
+    
+No subfolders exist 
+
+
+📁 lib
+C:\USERS\GARA\MUSIC\ANI\LIB
+|   date.ts
+|   db.ts
+|   utils.ts
+|   
++---generated
+|   \---prisma
+|       |   browser.ts
+|       |   client.ts
+|       |   commonInputTypes.ts
+|       |   enums.ts
+|       |   models.ts
+|       |   
+|       +---internal
+|       |       class.ts
+|       |       prismaNamespace.ts
+|       |       prismaNamespaceBrowser.ts
+|       |       
+|       \---models
+|               Admin.ts
+|               Challenge.ts
+|               ChallengePlayer.ts
+|               ChallengeTeam.ts
+|               Coins.ts
+|               CoinTransaction.ts
+|               Game.ts
+|               Match.ts
+|               MatchPlayer.ts
+|               Payment.ts
+|               Profile.ts
+|               User.ts
+|               
+\---services
+
+📁 prisma
+C:\USERS\GARA\MUSIC\ANI\PRISMA
+    schema.prisma
+    
+No subfolders exist 
+
+
+📁 public
+C:\USERS\GARA\MUSIC\ANI\PUBLIC
+    file.svg
+    globe.svg
+    next.svg
+    vercel.svg
+    window.svg
+    
+No subfolders exist 
+

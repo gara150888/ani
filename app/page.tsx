@@ -1,65 +1,124 @@
-import Image from "next/image";
+import { Button } from "@/components/ui/button"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <div className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-x-hidden">
+
+      <div
+        className="absolute inset-0 z-0"
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 0%, var(--primary) 0%, var(--background) 70%), linear-gradient(to bottom, rgba(255,255,255,0) 50%, var(--background) 100%)",
+          opacity: 0.8,
+        }}
+      />
+
+
+      <div
+        className="absolute left-1/2 top-0 z-0 h-[70%] w-full pointer-events-none"
+        style={{
+          WebkitMaskImage: "linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 75%)",
+          maskImage: "linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 75%)",
+          backgroundImage: "repeating-linear-gradient(90deg, var(--primary) 0px, var(--primary) 1px, transparent 1px, transparent 24px)",
+          transform: "translateX(-50%)",
+        }}
+      />
+
+
+      <div className="relative z-30 w-full pt-20 sm:pt-24 md:pt-28 lg:pt-32">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+
+            <div className="flex justify-center">
+              <Link
+                href="#link"
+                className="bg-muted hover:bg-background dark:hover:border-t-border group mx-auto flex w-fit items-center gap-2 sm:gap-3 md:gap-4 rounded-full border p-1 pl-3 sm:pl-4 shadow-md shadow-zinc-950/5 transition-all duration-300 dark:border-t-white/5 dark:shadow-zinc-950 hover:scale-105"
+              >
+                <span className="text-foreground text-xs sm:text-sm whitespace-nowrap">
+                  Introducing Gradient Tool
+                </span>
+                <span className="dark:border-background block h-3 w-0.5 sm:h-4 border-l bg-white dark:bg-zinc-700"></span>
+                <div className="bg-background group-hover:bg-muted size-5 sm:size-6 overflow-hidden rounded-full transition-all duration-500">
+                  <div className="flex w-10 sm:w-12 -translate-x-1/2 transition-transform duration-500 ease-in-out group-hover:translate-x-0">
+                    <span className="flex size-5 sm:size-6">
+                      <ArrowRight className="m-auto size-2.5 sm:size-3" />
+                    </span>
+                    <span className="flex size-5 sm:size-6">
+                      <ArrowRight className="m-auto size-2.5 sm:size-3" />
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            </div>
+
+
+            <h1 className="mx-auto mt-6 sm:mt-8 md:mt-10 lg:mt-16 max-w-4xl text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5.25rem] font-bold tracking-tighter text-white uppercase px-2">
+              Design Tools for User Experience
+            </h1>
+
+
+            <p className="mx-auto mt-4 sm:mt-6 md:mt-8 max-w-2xl text-sm sm:text-base md:text-lg text-white/80 px-4">
+              Explore the modern toolkit behind intuitive, accessible, and
+              engaging digital products.
+            </p>
+
+
+            <div className="mt-8 sm:mt-10 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 px-4">
+              <Button asChild size="lg" className="px-4 sm:px-5 md:px-6 text-sm sm:text-base w-full sm:w-auto">
+                <Link href="/sign-in" prefetch={false}>
+                  <span className="whitespace-nowrap font-(--font-inter)">Start Designing</span>
+                </Link>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="ghost"
+                className="px-4 sm:px-5 md:px-6 text-sm sm:text-base w-full sm:w-auto"
+              >
+                <Link href="dashboard" prefetch={false}>
+                  <span className="whitespace-nowrap">Request a demo</span>
+                </Link>
+              </Button>
+            </div>
+          </div>
+
+
+          <div className="relative mt-12 sm:mt-16 md:mt-20 lg:mt-24 overflow-visible px-2 sm:px-4">
+
+            <div
+              aria-hidden
+              className="absolute inset-x-0 bottom-0 z-10 h-24 sm:h-32 md:h-40 bg-linear-to-t from-background to-transparent pointer-events-none"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+
+            <div className="relative md:pb-8 mx-auto w-full max-w-5xl overflow-hidden rounded-2xl sm:rounded-3xl border bg-background shadow-2xl shadow-zinc-950/15 dark:shadow-zinc-950/30">
+
+              <div className="relative p-2 sm:p-3 md:p-8">
+                <img
+                  className="relative hidden w-full rounded-lg sm:rounded-xl dark:block"
+                  src="https://aliimam.in/r/bento-grid-02-light.png"
+                  alt="Gradient tool interface showcase"
+                  width="2700"
+                  height="1440"
+                  loading="lazy"
+                />
+
+                <img
+                  className="relative block w-full rounded-lg sm:rounded-xl dark:hidden"
+                  src="https://aliimam.in/r/bento-grid-02-dark.png"
+                  alt="Gradient tool interface showcase"
+                  width="2700"
+                  height="1440"
+                  loading="lazy"
+                />
+              </div>
+
+            </div>
+          </div>
         </div>
-      </main>
+      </div>
     </div>
-  );
+  )
 }
